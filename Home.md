@@ -3,6 +3,7 @@ Welcome to the matrix wiki!
 # 功能
 * 服务注册与发现（eureka）
 * API网关
+* API doc（Swagger2）
 * 统一配置
 * 熔断，限流
 * 监控
