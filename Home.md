@@ -13,3 +13,5 @@ Welcome to the matrix wiki!
 * 各级缓存机制
 * 消息总线
 * 日志采集
+* 黑白名单
+* 身份认证
